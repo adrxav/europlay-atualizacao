@@ -1,7 +1,7 @@
 {
- "codigo": 42,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v42/Europlay.apk",
- "tamanho": 23935310,
- "sha256": "9c69a4b76f507510677d0247ba5606b73eb63da053afccff65687d74cab6d0d5",
- "novidades": "A janela do MAC agora só aparece quando o aparelho não está ativado."
+ "codigo": 43,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v43/Europlay.apk",
+ "tamanho": 23939406,
+ "sha256": "11298aeeadc73b8d5c5758084d515bb618dae60f5dce8ae8fe5352407879f186",
+ "novidades": "Na tela inicial, o cartão em destaque passa trechos do filme ou da série."
 }
