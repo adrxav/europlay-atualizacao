@@ -1,7 +1,7 @@
 {
- "codigo": 47,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v47/Europlay.apk",
+ "codigo": 48,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v48/Europlay.apk",
  "tamanho": 24009107,
- "sha256": "efac0447cc14800a482fee61bfce8ee4a9caedd9fc0e354a2baeba494aaaa98b",
- "novidades": "Canais ao vivo novo: categorias à esquerda, prévia do canal à direita com a programação de agora e a próxima; estrela para favoritar"
+ "sha256": "b3f4e1d5442f906a6746b0b2d49d620ef89c8d6d89a8f2aadf03d623336ebb4e",
+ "novidades": "Engrenagem no botão de opções do player"
 }
