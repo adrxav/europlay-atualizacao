@@ -1,7 +1,7 @@
 {
- "codigo": 43,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v43/Europlay.apk",
- "tamanho": 23939406,
- "sha256": "11298aeeadc73b8d5c5758084d515bb618dae60f5dce8ae8fe5352407879f186",
- "novidades": "Na tela inicial, o cartão em destaque passa trechos do filme ou da série."
+ "codigo": 44,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v44/Europlay.apk",
+ "tamanho": 23943502,
+ "sha256": "dd90e08707212e000ca6795f1fa64e05f7e59bc7efcfba4816393d49a0af346b",
+ "novidades": "Busca nova com teclado próprio, sugestões e correção de erros; fundo dos perfis troca sozinho; app mais leve."
 }
