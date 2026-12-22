@@ -1,7 +1,7 @@
 {
- "codigo": 56,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v56/Europlay.apk",
+ "codigo": 57,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v57/Europlay.apk",
  "tamanho": 24041949,
- "sha256": "c5b364cb211a66a3b7aa15acd8b755bb4dbf97d517059a58d4b543a9aca4d459",
- "novidades": "Adulto: Assistir agora abre a janela do vídeo; Favoritos e Continuar com capa de uma cena e trechos tocando no seletor; app mais leve"
+ "sha256": "f85a442dfbec7992c930a2ee3ef1eba67e873a598d0cff4b08d723402e9eb503",
+ "novidades": "Corrige o app que fechava sozinho ao abrir pela primeira vez"
 }
