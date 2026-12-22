@@ -1,7 +1,7 @@
 {
- "codigo": 57,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v57/Europlay.apk",
+ "codigo": 58,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v58/Europlay.apk",
  "tamanho": 24041949,
- "sha256": "f85a442dfbec7992c930a2ee3ef1eba67e873a598d0cff4b08d723402e9eb503",
- "novidades": "Corrige o app que fechava sozinho ao abrir pela primeira vez"
+ "sha256": "5890ed82a2d157da8da62a815778432fe405e31cf5c869cdc7bdb1b70b38882b",
+ "novidades": "Corrige o app que fechava sozinho na TV (Fire Stick / Google TV)"
 }
