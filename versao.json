@@ -1,7 +1,7 @@
 {
- "codigo": 49,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v49/Europlay.apk",
- "tamanho": 24025565,
- "sha256": "55fca10d182f4e03838d019aedc36090506ff0ffb105a762473d6bd65f392871",
- "novidades": "Novo: botão de transmitir para a TV no player do celular (Chromecast, Google TV e smart TVs com DLNA). Lista tenta de novo quando o servidor falha."
+ "codigo": 50,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v50/Europlay.apk",
+ "tamanho": 24033757,
+ "sha256": "142f32a86589f9711bf1d0f85adc2e8e80872294a1c12b296ae883389867ef09",
+ "novidades": "Nova área Adulto com pesquisa própria; transmitir para a TV pelo topo; prévia no mouse sempre abre; player já deitado no celular"
 }
