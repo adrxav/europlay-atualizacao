@@ -1,7 +1,7 @@
 {
- "codigo": 45,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v45/Europlay.apk",
- "tamanho": 24062355,
- "sha256": "7320df7432d038fcd768438cda585d793f6e5701311b5fa0e3ba60fea68f1915",
- "novidades": "Nova abertura animada com som novo e aba Adulto (liberada em Ajustes com senha)"
+ "codigo": 46,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v46/Europlay.apk",
+ "tamanho": 24005011,
+ "sha256": "ad6cd790c2994351158f21dbd0a1c3d593a9b2577a30847ef99cdc3249a73bc6",
+ "novidades": "Sincroniza favoritos, histórico, onde parou e perfis com o site; teclado do app só na TV; abertura antiga de volta"
 }
