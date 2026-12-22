@@ -1,7 +1,7 @@
 {
- "codigo": 39,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v39/Europlay.apk",
+ "codigo": 40,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v40/Europlay.apk",
  "tamanho": 23935310,
- "sha256": "6e0cd5d04fec65b373f7a1627e8488c26e665a0fe97559fefe1bc21047b47d62",
- "novidades": "Abertura nova e atualização automática do app."
+ "sha256": "a939efcaa575652e298594020911e6fcd2af3edfe346b94089055dedb8f81ba2",
+ "novidades": "App mais leve e rápido na TV e abertura nova com a logo Europlay."
 }
