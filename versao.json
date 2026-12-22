@@ -1,7 +1,7 @@
 {
- "codigo": 50,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v50/Europlay.apk",
+ "codigo": 51,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v51/Europlay.apk",
  "tamanho": 24033757,
- "sha256": "142f32a86589f9711bf1d0f85adc2e8e80872294a1c12b296ae883389867ef09",
- "novidades": "Nova área Adulto com pesquisa própria; transmitir para a TV pelo topo; prévia no mouse sempre abre; player já deitado no celular"
+ "sha256": "6778e7110243880648d64fba80b0965d11ea7b9c9b1d39ebe7114f0b81513061",
+ "novidades": "Título dos vídeos adultos menor; nova área Adulto com pesquisa própria; transmitir para a TV pelo topo"
 }
