@@ -1,7 +1,7 @@
 {
- "codigo": 61,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v61/Europlay.apk",
- "tamanho": 23984536,
- "sha256": "d2a3eb0691dcf3d97671b09fed09026a875a50215006801cd68d4c58e0bc1602",
- "novidades": "Celular: telas sempre em pé, filmes deitados. Abertura nova mais suave."
+ "codigo": 62,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v62/Europlay.apk",
+ "tamanho": 24021606,
+ "sha256": "7bbc7bbf86c9e495b177ba4ff6d531775b05e934742f8765d5f55fbc55935ce7",
+ "novidades": "Abertura com som. Botão + no player para guardar na lista. Capas do adulto mais rápidas."
 }
