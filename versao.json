@@ -1,7 +1,7 @@
 {
- "codigo": 66,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v66/Europlay.apk",
+ "codigo": 67,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v67/Europlay.apk",
  "tamanho": 24030424,
- "sha256": "901809503f451fcb940256629d744dd62e4f3c46e6bb87cfa1c36b850f5f5998",
- "novidades": "Prévia do cartão bem mais rápida; destaque do início só com fotos largas e com prévias dos filmes; Lançamentos iguais aos do servidor."
+ "sha256": "40854b1a97713b7afd7f9b0d4c232b9963a24316b8947ea8a9eb9652b64c7fd7",
+ "novidades": "Corrige a prévia: o vídeo anterior não fica mais por cima do cartão seguinte, as capas aparecem nítidas e o destaque não fica mais preto."
 }
