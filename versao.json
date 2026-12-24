@@ -1,7 +1,7 @@
 {
- "codigo": 65,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v65/Europlay.apk",
+ "codigo": 66,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v66/Europlay.apk",
  "tamanho": 24030424,
- "sha256": "ad16842798ea24fa31999d352ecc16dcc20bba681d2aeea75c46aad48eed5c53",
- "novidades": "Seus perfis voltam sozinhos: ao abrir o app, mesmo depois de reinstalar, os perfis guardados na sua conta aparecem na tela 'Quem está assistindo?'."
+ "sha256": "901809503f451fcb940256629d744dd62e4f3c46e6bb87cfa1c36b850f5f5998",
+ "novidades": "Prévia do cartão bem mais rápida; destaque do início só com fotos largas e com prévias dos filmes; Lançamentos iguais aos do servidor."
 }
