@@ -1,7 +1,7 @@
 {
- "codigo": 63,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v63/Europlay.apk",
- "tamanho": 24021606,
- "sha256": "b2bc6232b7f543dbc3f46f56780a24f4524829e66b3f77b8626325b473e78ee1",
- "novidades": "Corrige a tela de 'Aplicativo expirado' que aparecia com o MAC ativado: a data do painel agora é lida em vários formatos e vale até o fim do dia; a tela mostra a data que o painel mandou."
+ "codigo": 64,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v64/Europlay.apk",
+ "tamanho": 24030424,
+ "sha256": "9aff36928965b8912224119e482fe17779433e44c29858d3e4c889d00dda527a",
+ "novidades": "Tela de ativação refeita: visual novo, MAC e chave em destaque, passo a passo e data de vencimento que o painel mandou. O aviso de atualização agora aparece também nessa tela."
 }
