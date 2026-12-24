@@ -1,7 +1,7 @@
 {
- "codigo": 64,
- "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v64/Europlay.apk",
+ "codigo": 65,
+ "apk": "https://github.com/adrxav/europlay-atualizacao/releases/download/v65/Europlay.apk",
  "tamanho": 24030424,
- "sha256": "9aff36928965b8912224119e482fe17779433e44c29858d3e4c889d00dda527a",
- "novidades": "Tela de ativação refeita: visual novo, MAC e chave em destaque, passo a passo e data de vencimento que o painel mandou. O aviso de atualização agora aparece também nessa tela."
+ "sha256": "ad16842798ea24fa31999d352ecc16dcc20bba681d2aeea75c46aad48eed5c53",
+ "novidades": "Seus perfis voltam sozinhos: ao abrir o app, mesmo depois de reinstalar, os perfis guardados na sua conta aparecem na tela 'Quem está assistindo?'."
 }
